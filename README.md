@@ -13,7 +13,9 @@ A Chrome extension that hides the survey cards Facebook shows after you click an
 
 ## How it works
 
-The card is found by its button labels (`Close promotion`, `I didn't buy anything`), with the question text as a fallback. It does not depend on Facebook's generated class names. The script stops at the feed boundary, so it never hides the feed itself.
+The card is found by its button labels (`Close promotion`, the rating buttons, `I didn't buy anything`) and its question text. A card is hidden only when it shows two of these signals, so other promotions with a close button are left alone. It does not depend on Facebook's generated class names or element ids.
+
+Only the one feed item holding the survey is hidden: the script finds the edges of that item from the feed's structure and never hides anything containing more than one post.
 
 ## Other languages
 
