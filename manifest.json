@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Hide Facebook Purchase Surveys",
+    "version": "1.0.0",
+    "description": "Hides Facebook's 'how would you describe your experience?' purchase survey cards.",
+    "content_scripts": [
+      {
+        "matches": ["*://*.facebook.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+}
